@@ -50,22 +50,22 @@
               dbus
               gdk-pixbuf
               luaEnv
-              xorg.libpthreadstubs
+              libpthreadstubs
               libstartup_notification
               libxdg_basedir
               lua
               net-tools
               pango
-              xorg.xcbutilcursor
-              xorg.libXau
-              xorg.libXdmcp
-              xorg.libxcb
-              xorg.libxshmfence
-              xorg.xcbutil
-              xorg.xcbutilimage
-              xorg.xcbutilkeysyms
-              xorg.xcbutilrenderutil
-              xorg.xcbutilwm
+              xcbutilcursor
+              libXau
+              libXdmcp
+              libxcb
+              libxshmfence
+              xcbutil
+              xcbutilimage
+              xcbutilkeysyms
+              xcbutilrenderutil
+              xcbutilwm
               libxkbcommon
               xcbutilxrm
               hicolor-icon-theme
