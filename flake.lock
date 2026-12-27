@@ -3,11 +3,11 @@
     "awesome-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1776965234,
-        "narHash": "sha256-l3fGfMEy2i4sNOvsxYFB5gsgswJPRLHk35cxQNB1tR0=",
+        "lastModified": 1798337889,
+        "narHash": "sha256-PPoXULF5jKK3GWxAf91jAFnTY3wBrj1v3qE2wvqzWN8=",
         "owner": "awesomewm",
         "repo": "awesome",
-        "rev": "c104846a2cc954ce97077146e5964667c81c2165",
+        "rev": "f2bd0f25f3f6212c5aa06ef821bee55050b25ccb",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1764517877,
-        "narHash": "sha256-pp3uT4hHijIC8JUK5MEqeAWmParJrgBVzHLNfJDZxg4=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2d293cbfa5a793b4c50d17c05ef9e385b90edf6c",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
